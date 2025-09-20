@@ -24,3 +24,5 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Removed floating Buy Me a Coffee widget overrides; now using a TopBar link */
